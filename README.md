@@ -3,10 +3,12 @@
 A Claude Code status line that shows the model, the reasoning effort and how much of the context window is used:
 
 ```text
-Opus 5.5 · high · 142k/1M (14%)
+Opus 5.5 · high · 142k/1M (14%) · node v24.21.0
 ```
 
 The model and effort are blue. The context figure shifts from green at 0% through yellow at 50% to red at 100%. The effort only shows when the model reports one.
+
+The Node version shows when `node` is on the PATH. It runs from the session's directory. When the nearest `.nvmrc` or `.node-version` asks for a different version, the segment turns red and names the wanted one, for example `node v20.10.0 ≠ 24.21.0`. That happens when nvm doesn't switch versions in the non-interactive shell Claude Code uses.
 
 ## Install
 
