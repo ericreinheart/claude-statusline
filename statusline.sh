@@ -42,6 +42,6 @@ printf '%s' "$input" | jq -r --arg node "$node_version" --arg wanted "$wanted" '
       # Red, with the wanted version, when node differs from the project pin.
       (if $node == "" then empty
        elif $wanted != "" and ($node | ltrimstr("v")) != ($wanted | ltrimstr("v"))
-       then "\u001b[31mnode " + $node + " ≠ " + ($wanted | ltrimstr("v")) + "\u001b[0m"
-       else "node " + $node end)
+       then "\u001b[31m⬢ " + $node + " ≠ " + ($wanted | ltrimstr("v")) + "\u001b[0m"
+       else "\u001b[38;2;95;160;78m⬢\u001b[0m " + $node end)
     ] | join(" · ")'
