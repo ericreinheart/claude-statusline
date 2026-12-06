@@ -1,6 +1,6 @@
 # claude-statusline
 
-A Claude Code status line that shows the model, the reasoning effort and how much of the context window is used:
+A Claude Code status line that shows the model, the reasoning effort, how much of the context window is used and the Node version:
 
 ```text
 Opus 5.5 · high · 142k/1M (14%) · ⬢ v24.21.0
