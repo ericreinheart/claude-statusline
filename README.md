@@ -38,3 +38,7 @@ echo '{"model":{"display_name":"Opus 5.5"},"effort":{"level":"high"},"context_wi
 ```
 
 The colours are 24-bit. A terminal limited to 16 colours shows the nearest match.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
